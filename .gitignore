@@ -1,0 +1,17 @@
+# Python / Streamlit
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# GITA runtime data: accounts, chats and learning live here.
+# NEVER commit these - every deployment starts with no accounts.
+data/users.json
+data/users/
+data/pending_users.json
+data/email_config.json
+data/learning/
+
+# Local test copies
+gita_ui*/

@@ -1,0 +1,13 @@
+# Pinned to compatible ranges for reproducibility (tested on Python 3.12/3.14).
+streamlit>=1.36,<2
+numpy>=1.26,<3
+# fastembed is pinned exactly: the semantic ranking (and therefore which
+# verse is returned first) shifts between fastembed releases, so the
+# deployed build must use the version the test suite was verified against.
+fastembed==0.9.1
+cryptography>=42,<46   # per-user chat encryption (vault.py)
+pillow>=10,<12         # avatar optimisation script (also a Streamlit dependency)
+# Optional: scripts/build_embeddings.py can also export a ChromaDB
+# collection if chromadb is installed. The app itself reads
+# data/embeddings.npy and runs fine without it.
+# chromadb>=0.5,<1

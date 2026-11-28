@@ -1,0 +1,109 @@
+{"question": "I am studying hard for my exams but I am scared of failure and keep thinking about the results", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "My friends score more than me though I study more, I feel like giving up", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "Tomorrow is my exam and I cannot sleep because of tension about the result", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "I failed my exam, everyone is disappointed in me, what does the Gita say", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "My exam is in one week and I have not revised anything, I am panicking", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "I blank out in the exam hall even though I studied well", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "My parents will compare my marks with my cousin, I am dreading results day", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "How can I study without constantly checking what rank I will get", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "I topped last time and now I am terrified of losing my position", "topic": "exam", "expected_any_of": ["2.47", "2.48", "2.50"]}
+{"question": "I get angry very quickly even over small things, how can I control it", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "My father shouts at me daily and I shout back, I feel guilty later", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "A colleague insulted me in a meeting and I am still furious after a week", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "I broke my phone in anger yesterday, why does this keep happening", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "Small things at home irritate me and I end up shouting at my mother", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "I hold grudges for months after someone hurts me", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "Road rage makes me lose my temper daily while driving", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "My anger is spoiling my relationship with my children", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "Why do I say hurtful things when I am angry and regret them later", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "I am jealous of my friend who got a better job package than me", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "My brother is more successful and relatives keep comparing us", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "Everyone in my class seems ahead of me, I feel worthless", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "My best friend got selected in a company where I was rejected", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "I feel jealous when my sister gets praised by our parents", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "Seeing others travel and enjoy on social media makes me feel my life is a failure", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "My junior got promoted before me and I cannot feel happy for him", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "I keep comparing my body and looks with others and feel inferior", "topic": "jealousy", "expected_any_of": ["18.47", "3.35", "12.13"]}
+{"question": "I am always anxious about what will happen in my future", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "I am scared to speak in public, my hands shake", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "After the pandemic I fear losing my family all the time", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "I fear losing my job in this recession and cannot think of anything else", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "Fear of death keeps coming to my mind at night", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "I am scared of what people will say if I fail", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "Starting a business feels risky and fear stops me every time", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "I worry constantly about my children's safety", "topic": "fear", "expected_any_of": ["16.1", "4.10", "18.30"]}
+{"question": "Someone I love is ignoring me and I cannot concentrate on anything", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "My girlfriend left me and I check her profile every hour", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "I love my son so much that I cannot let him move to another city for work", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "I cannot stop thinking about my ex even after one year", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "My happiness depends completely on my husband's mood", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "I feel restless when my friend does not reply to my messages quickly", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "Letting go of my old home after moving cities is very painful", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "I love my parents so much that the thought of losing them scares me daily", "topic": "attachment", "expected_any_of": ["2.62", "2.70", "12.13"]}
+{"question": "I lost my grandfather last month and the grief is not reducing", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "My mother died and people say I should be strong, but I cry every night", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "What does the Gita say happens to the soul after death", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "After my father's death our house feels empty and I cannot work", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "I lost my job and my savings together, I feel completely broken", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "My pet died and people laugh when I say I am grieving", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "How should one face the death of a loved one according to Krishna", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "Everything in life feels temporary and meaningless after my loss", "topic": "grief", "expected_any_of": ["2.20", "2.13", "2.27"]}
+{"question": "My mind keeps wandering when I try to concentrate on studies", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "I am addicted to my phone and cannot focus for even 20 minutes", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "How do I meditate, my thoughts never stop", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "During prayer my mind runs to a hundred other things", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "I start studying and within five minutes I am scrolling reels", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "My thoughts keep replaying an embarrassing moment again and again", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "How can I calm my restless mind before sleep", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "I cannot sit still for meditation even for two minutes", "topic": "mind", "expected_any_of": ["6.6", "6.35", "6.26"]}
+{"question": "I have two important responsibilities, whichever I choose someone will be disappointed", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "Should I take the high-paying job I dislike or the meaningful job that pays less", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "My parents want me to be a doctor but I want to be a designer, what is my duty", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "My family business needs me but my passion is music, which is my dharma", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "As a manager I must fire a kind person, my duty feels cruel", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "Should I support my parents financially or save for my own future first", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "I am confused whether to marry now or focus on my career for five years", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "My friend is doing wrong in the office, is it my duty to report him", "topic": "duty", "expected_any_of": ["18.63", "3.35", "18.47"]}
+{"question": "I am very lazy and procrastinate everything, how do I become disciplined", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "I decide to wake up early every day but fail by the third day", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "How do I control my desires and bad habits according to the Gita", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "I know exercise is good but I have no self control over food", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "Every new year I make resolutions and break them in a week", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "I study only the night before the exam, how do I become consistent", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "My desires pull me in the opposite direction of my goals", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "How did Arjuna learn to control his senses, I have no discipline", "topic": "discipline", "expected_any_of": ["3.43", "3.37", "16.21"]}
+{"question": "I have everything but no peace of mind, why", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "Good days make me overexcited and bad days destroy me, how do I stay balanced", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "My life is full of stress and suffering, what does Krishna teach about this", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "Money came but peace did not, what is missing in my life", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "Insults disturb me for days, how do I become unshaken", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "I feel peaceful in the temple but lose it the moment I reach home", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "Success makes me proud and failure makes me depressed, I want equanimity", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "What is the secret of lasting happiness in the Gita", "topic": "peace", "expected_any_of": ["2.14", "2.56", "2.70"]}
+{"question": "I work hard but my boss never appreciates me, I feel like quitting", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "I am confused about my career and keep changing jobs", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "How should I treat my work according to the Bhagavad Gita", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "My team takes credit for my work and I feel exploited", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "I hate Mondays, my job feels meaningless even though it pays well", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "How do I work without worrying about appraisal and promotion", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "I want to start working honestly but my office rewards shortcuts", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "Balancing work and family is destroying my health", "topic": "work", "expected_any_of": ["2.47", "3.19", "18.46"]}
+{"question": "Explain the concept of Karma in the Bhagavad Gita in detail", "topic": "knowledge", "expected_any_of": ["4.38", "2.20", "13.8"]}
+{"question": "What is the Atma or soul according to the Gita", "topic": "knowledge", "expected_any_of": ["4.38", "2.20", "13.8"]}
+{"question": "What are the three gunas and how do they affect me", "topic": "knowledge", "expected_any_of": ["4.38", "2.20", "13.8"]}
+{"question": "What is the difference between the body and the soul in the Gita", "topic": "knowledge", "expected_any_of": ["4.38", "2.20", "13.8"]}
+{"question": "Explain samsara and rebirth as the Gita sees it", "topic": "knowledge", "expected_any_of": ["4.38", "2.20", "13.8"]}
+{"question": "What does Krishna say about the nature of God", "topic": "knowledge", "expected_any_of": ["4.38", "2.20", "13.8"]}
+{"question": "What is moksha and how is it attained according to the Gita", "topic": "knowledge", "expected_any_of": ["4.38", "2.20", "13.8"]}
+{"question": "Why does Krishna ask Arjuna to fight if violence is wrong", "topic": "knowledge", "expected_any_of": ["2.31", "2.32", "2.33", "2.38"]}
+{"question": "I am being bullied at college and I am scared to go back", "topic": "injustice", "expected_any_of": ["2.3", "2.31", "16.1"]}
+{"question": "Seniors rag me in the hostel and I feel humiliated", "topic": "injustice", "expected_any_of": ["2.3", "2.31", "16.1"]}
+{"question": "I am unable to forgive my friend who betrayed me", "topic": "forgiveness", "expected_any_of": ["12.13", "16.1", "18.66"]}
+{"question": "I feel guilty about a decision I made years ago", "topic": "forgiveness", "expected_any_of": ["12.13", "16.1", "18.66"]}
+{"question": "I have lost confidence in myself after failing twice", "topic": "confidence", "expected_any_of": ["6.5", "6.6", "18.46"]}
+{"question": "I feel my life has no purpose, what does the Gita say", "topic": "confidence", "expected_any_of": ["6.5", "6.6", "18.46"]}
+{"question": "I feel restless because outcomes never match my hard work", "topic": "exam", "expected_any_of": ["2.47", "2.48", "6.35"]}
+{"question": "ನನಗೆ ಕೋಪವನ್ನು ನಿಯಂತ್ರಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ", "topic": "anger", "expected_any_of": ["2.62", "2.63", "3.37"]}
+{"question": "मुझे परीक्षा के परिणाम की चिंता है", "topic": "exam", "expected_any_of": ["2.47", "2.48"]}
+{"question": "How do I stop comparing my salary with my colleague", "topic": "work", "expected_any_of": ["2.47", "18.47", "3.35"]}
+{"question": "What does the Gita say about the soul and death", "topic": "knowledge", "expected_any_of": ["2.20", "2.13", "2.22"]}
